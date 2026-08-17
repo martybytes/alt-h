@@ -7,7 +7,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$Repo = "martsamp77/alt-h"
+$Repo = "martybytes/alt-h"
 $AppName = "AltHMinimize"
 $DisplayName = "Alt-H Minimize"
 $InstallDir = Join-Path $env:LOCALAPPDATA "Programs\AltHMinimize"

@@ -29,7 +29,7 @@ bin\Release\net10.0-windows\win-x64\publish\AltHMinimize.exe
 Install the latest release for the current user:
 
 ```powershell
-irm https://raw.githubusercontent.com/martsamp77/alt-h/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/martybytes/alt-h/main/install.ps1 | iex
 ```
 
 The installer writes `AltHMinimize.exe` to:
@@ -41,13 +41,13 @@ The installer writes `AltHMinimize.exe` to:
 It enables startup by default. To install without startup or without launching immediately, run:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/martsamp77/alt-h/main/install.ps1))) -NoStartup -NoRun
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/martybytes/alt-h/main/install.ps1))) -NoStartup -NoRun
 ```
 
 To uninstall:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/martsamp77/alt-h/main/install.ps1))) -Uninstall
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/martybytes/alt-h/main/install.ps1))) -Uninstall
 ```
 
 You can also download the MSI from the GitHub Releases page.
